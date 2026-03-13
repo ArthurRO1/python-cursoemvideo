@@ -1,0 +1,5 @@
+name = input('digite seu nome completo: ').lower().strip()
+n = name.split()
+print('analizando seu nome.....')
+print('o seu primeiro nome é {}'.format(n[0]))
+print('o seu ultimo nome é {}'.format(n[len(n)-1]))

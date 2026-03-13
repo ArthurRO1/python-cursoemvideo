@@ -1,0 +1,5 @@
+name = input('digite uma frase: ').upper().strip()
+print('analizando quantas letras A tem na frase....')
+print('tem no total {} letras A'.format(name.count('A')))
+print('a primeira letra A apareceu na posição: {}'.format(name.find('A')+1))
+print('e a ultima vez q aparece a letra A é: {}'.format(name.rfind('A')+1))
